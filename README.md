@@ -5,6 +5,8 @@
 **Global runtime URL redirection + JSON crash shield for Android native code.**
 Built by **[ParallaxDemon](https://github.com/ParallaxDemon)** with Dobby + And64InlineHook.
 
+📖 **Full install, load-order and smali documentation:** [DOCUMENTATION.md](DOCUMENTATION.md)
+
 ---
 
 ## What it does
