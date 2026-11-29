@@ -100,3 +100,18 @@ $ANDROID_NDK_HOME/ndk-build -j2
 - `artifacts/` — locally collected builds (not required for the standalone package).
 
 No config loader, no name-filtered library list, no original-library forwarding.
+
+---
+
+## Final build (source commit `8ceb3c4`, CI run `46249141906`)
+
+Download: [liburlhook-all-8ceb3c4.zip](https://github.com/ParallaxDemon/ParallaxUrlStrenthChecking/actions/runs/46249141906/artifacts/15304693599)
+
+| ABI | SHA-256 |
+|---|---|
+| `arm64-v8a` | `bb68d75c54dbe0d2b92e716cf5142b829a929dc4056bbcf6ec870cea03157cc6` |
+| `armeabi-v7a` | `6786fa3013cba1e9316efb8890343b8ff16d8bbe71fe9ce65c1db84cf5bf579c` |
+| `x86` | `b62befe12eaeaaf95fabd39cdc564da962de90c438e6a9c83d36eea7d66d97d1` |
+| `x86_64` | `a300c4abe3f1868b5e4589c0c959d3dc6a0cf0cc14f9fefa793b2e75bc0d2efc` |
+
+The same final binaries are checked in under `artifacts/` and `app/src/main/jniLibs/`.

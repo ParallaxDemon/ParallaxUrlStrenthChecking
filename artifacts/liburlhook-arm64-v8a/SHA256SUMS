@@ -1,2 +1,1 @@
-bb0d3df8c99304415a6f7319339a136ab9dbf1755db00c2c1d34bfa99c8749ae  app/src/main/jniLibs/arm64-v8a/liburlhook.so
-bb0d3df8c99304415a6f7319339a136ab9dbf1755db00c2c1d34bfa99c8749ae  artifacts/liburlhook-arm64-v8a/liburlhook.so
+bb68d75c54dbe0d2b92e716cf5142b829a929dc4056bbcf6ec870cea03157cc6  liburlhook.so

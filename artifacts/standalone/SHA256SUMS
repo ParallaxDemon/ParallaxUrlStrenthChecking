@@ -1,2 +1,4 @@
-bb0d3df8c99304415a6f7319339a136ab9dbf1755db00c2c1d34bfa99c8749ae  liburlhook-arm64-v8a.so
-c8cd548df38d2c9530ce38534308d594f507cc4d3a8e8fe9e8da090cfe10ec25  liburlhook-all.zip
+bb68d75c54dbe0d2b92e716cf5142b829a929dc4056bbcf6ec870cea03157cc6  ./arm64-v8a/liburlhook.so
+6786fa3013cba1e9316efb8890343b8ff16d8bbe71fe9ce65c1db84cf5bf579c  ./armeabi-v7a/liburlhook.so
+b62befe12eaeaaf95fabd39cdc564da962de90c438e6a9c83d36eea7d66d97d1  ./x86/liburlhook.so
+a300c4abe3f1868b5e4589c0c959d3dc6a0cf0cc14f9fefa793b2e75bc0d2efc  ./x86_64/liburlhook.so
